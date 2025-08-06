@@ -1,0 +1,87 @@
+@media (max-width: 600px) {
+    section {
+        padding-inline: 40px;
+    }
+}
+
+@media (max-width: 470px) {
+    section {
+        padding-inline: 40px;
+    }
+    .title-container h1 {
+        word-wrap: break-word;
+    }
+}
+
+@media (min-width: 1571px) and (max-width: 1840px) {
+    .photo-cards .card {
+        width: 460px;
+    }
+    .photo-cards img {
+        height: 255px;
+    }
+}
+
+@media (min-width: 1371px) and (max-width: 1400px) {
+    .photo-cards .card {
+        width: 380px;
+    }
+    .photo-cards img {
+        height: 275px;
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1370px) {
+    .photo-cards .card {
+        width: 340px;
+    }
+    .photo-cards img {
+        height: 255px;
+    }
+}
+
+@media (min-width: 1061px) and (max-width: 1200px) {
+    .photo-cards .card {
+        width: 430px;
+    }
+    .photo-cards img {
+        height: 235px;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1060px) {
+    .photo-cards .card {
+        width: 360px;
+    }
+    .photo-cards img {
+        height: 235px;
+    }
+}
+
+@media (max-width: 900px) {
+    .photo-cards .card {
+        width: 100%;
+    }
+    .photo-cards img {
+        height: 300px;
+    }
+}
+/*  */
+@media (max-width: 870px) {
+    .pagination {
+        flex-direction: column;
+    }
+    .pages {
+        margin-block: 10px;
+    }
+}
+
+@media (max-width: 440px) {
+    .pages {
+        flex-wrap: wrap;
+    }
+    .pagination .pages button  {
+        width: 40px;
+        height: 40px;
+    }
+}

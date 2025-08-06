@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../responsive/footer_responsive.css">
+    <link rel="stylesheet" href="../responsive/header_responsive.css">
+    <link rel="stylesheet" href="../responsive/navbar_responsive.css">
+    <link rel="stylesheet" href="../responsive/photo_cards_responsive.css">
+    <link rel="stylesheet" href="../responsive/contact_responsive.css">
+    <style>
+        section .contact_us {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+        }
+
+        section .contact_us div h1 {
+            margin-bottom: 50px;
+        }
+
+        section .contact_us div {
+            flex: 1;
+        }
+
+        .contact_page form {
+            margin-inline: 74px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        select {
+            color: #099;
+        }
+
+        section form input,
+        section form select,
+        section form textarea {
+            font-family: system-ui, "Segoe UI", 'Roboto', "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            padding: 13px 20px;
+            border: none;
+            outline: none;
+            border: solid 1px rgb(206, 212, 218);
+            font-size: 16px;
+        }
+
+        section form input::placeholder,
+        section form textarea::placeholder {
+            color: #099;
+        }
+
+        section form input:focus,
+        section form select:focus,
+        section form textarea:focus {
+            box-shadow: 0 0 0 5px #c2dbfe;
+            border: solid 1px #90bbf8;
+        }
+
+        section button {
+            padding: 12px 50px 14px;
+            line-height: 28px;
+            font-size: 19.2px;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+            background-color: rgb(0, 153, 153);
+            color: #fff;
+        }
+
+        section button:hover {
+            background-color: rgb(8, 105, 105);
+        }
+
+        .contact_page,
+        .our_address,
+        .our_location {
+            padding-inline: 12px;
+        }
+
+        section .our_address p {
+            margin-bottom: 50px;
+        }
+
+        section .our_address a {
+            display: block;
+            color: #999;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+
+        section .our_address a:hover {
+            color: #099;
+        }
+
+        section .our_address a i {
+            margin-right: 10px;
+        }
+
+        section .map iframe {
+            width: 480px;
+            height: 480px;
+        }
+
+        .people_cards {
+            margin-top: 120px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .people_cards .card {
+            width: 22%;
+        }
+
+        .people_cards .card img {
+            width: 100%;
+        }
+
+        .people_cards h2 {
+            color: rgb(204, 102, 153);
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        .people_cards a {
+            color: #666666;
+            background-color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <a class="logo-name"><i class="fa fa-solid fa-film"></i>Catalog-Z</a>
+        </div>
+        <ul>
+            <li><a id="photos" href="../index.html" data-color="#3cf">photos</a></li>
+            <li><a id="videos" href="../pages/videos.html" data-color="#f66">videos</a></li>
+            <li><a id="about" href="../pages/about.html" data-color="#3c6">about</a></li>
+            <li><a id="contact" href="" data-color="#c6c">contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+
+    </header>
+
+    <section>
+        <div class="contact_us">
+            <div class="contact_page">
+                <h1>Contact Page</h1>
+                <form>
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="Email">
+                    <select>
+                        <option value="">Subject</option>
+                        <option value="">Sales & Marketing</option>
+                        <option value="">Creative Design</option>
+                        <option value="">UI / UX</option>
+                    </select>
+                    <textarea placeholder="Message" rows="10"></textarea>
+                    <div><button type="submit">Send</button></div>
+                </form>
+            </div>
+            <div class="our_address">
+                <h1>Our Address</h1>
+                <div>
+                    <p>
+                        Quisque eleifend mi et nisi eleifend pretium. Duis porttitor accumsan arcu id rhoncus. Praesent
+                        fermentum venenatis ipsum, eget vestibulum purus.
+                    </p>
+                    <p>
+                        Nulla ut scelerisque elit, in fermentum ante. Aliquam congue mattis erat, eget iaculis enim
+                        posuere nec. Quisque risus turpis, tempus in iaculis.
+                    </p>
+                    <p>
+                        120-240 Fusce eleifend varius tempus <br>
+                        Duis consectetur at ligula 10660
+                    </p>
+                    <a href=""><i class="fa-solid fa-envelope"></i> Email: info@company.com</a>
+                    <a href=""><i class="fa-solid fa-phone-flip"></i> Tel: 010-020-0340</a>
+                    <a href=""><i class="fa-solid fa-globe"></i> URL: www.company.com</a>
+                </div>
+            </div>
+            <div class="our_location">
+                <h1>Our Location</h1>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13739.56898655241!2d114.29932747619628!3d30.58058710714819!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x342eaf10be8f1d59%3A0xfcd01e20f07ec3!2sHankou%20HSBC%20Building!5e0!3m2!1sar!2sus!4v1754376113965!5m2!1sar!2sus"
+                        style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="people_cards">
+            <div class="card">
+                <img src="../images/people-1.jpg" alt="">
+                <h1>Ryan White</h1>
+                <h2>Chief Executive Officer</h2>
+                <p>
+                    Mauris ante tellus, feugiat nec metus non, bibendum semper velit. Praesent laoreet urna id tristique
+                    fermentum. Morbi venenatis dui quis diam mollis pellentesque.
+                </p>
+                <div class="personal_social_media">
+                    <div class="social-media">
+                        <a href=""><i class="fa fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="../images/people-2.jpg" alt="">
+                <h1>Catherine Pinky</h1>
+                <h2>Chief Marketing Officer</h2>
+                <p>
+                    Sed faucibus nec velit finibus accumsan. Sed varius augue et leo pharetra, in varius lacus eleifend.
+                    Quisque ut eleifend lacus.
+                </p>
+                <div class="personal_social_media">
+                    <div class="social-media">
+                        <a href=""><i class="fa fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="../images/people-3.jpg" alt="">
+                <h1>Johnny Brief</h1>
+                <h2>Accounting Executive</h2>
+                <p>
+                    Sed faucibus nec velit finibus accumsan. Sed varius augue et leo pharetra, in varius lacus eleifend.
+                    Quisque ut eleifend lacus.
+                </p>
+                <div class="personal_social_media">
+                    <div class="social-media">
+                        <a href=""><i class="fa fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="../images/people-4.jpg" alt="">
+                <h1>George Nelson</h1>
+                <h2>Creative Art Director</h2>
+                <p>
+                    Nunc convallis facilisis congue. Curabitur gravida rutrum justo sed pulvinar. Pellentesque ac ante
+                    in erat bibendum dignissim.
+                </p>
+                <div class="personal_social_media">
+                    <div class="social-media">
+                        <a href=""><i class="fa fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <section>
+            <div class="footer_container">
+                <div class="about">
+                    <h4>About Catalog-Z</h4>
+                    <p>
+                        Catalog-Z is free <a href="#">Bootstrap 5</a> Alpha 2 HTML Template for video and photo
+                        websites.
+                        You
+                        can freely use
+                        this TemplateMo layout for a front-end integration with any kind of CMS website.
+                    </p>
+                </div>
+                <div class="links">
+                    <h4>Our Links</h4>
+                    <a href="#">Advertise</a>
+                    <a href="#">Support</a>
+                    <a href="#">Our Company</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="media">
+                    <div class="social-media">
+                        <a href=""><i class="fa fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa fa-brands fa-instagram"></i></a>
+                        <a href=""><i class="fa fa-brands fa-pinterest"></i></a>
+                    </div>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="privacy">
+                <p>
+                    Copyright 2020 Catalog-Z Company. All rights reserved.
+                </p>
+                <p>Designed by <a href="">TemplateMo</a></p>
+            </div>
+        </section>
+    </footer>
+
+    <script src="../main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,292 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui,"Segoe UI",'Roboto',"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+}
+nav {
+    height: 65px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 91vw;
+    margin: 0 auto;
+
+}
+.logo a i {
+    margin-right: 10px;
+}
+.logo a {
+    color: #3399cc;
+    font-size: 25px;
+    font-weight: 400;
+    text-decoration: none;
+    cursor: pointer;
+}
+.logo a:hover {
+    color: #099;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+nav ul li:nth-of-type(1) a {
+    border-bottom: solid 4px #3cf;
+}
+nav ul li:nth-of-type(1) a:hover {
+    border-bottom: solid 4px #3cf;
+}
+nav ul li:nth-of-type(2) a:hover {
+    border-bottom: solid 4px #f66;
+}
+nav ul li:nth-of-type(3) a:hover {
+    border-bottom: solid 4px #3c6;
+}
+nav ul li:nth-of-type(4) a:hover {
+    border-bottom: solid 4px #c6c;
+}
+nav ul li a {
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 19px;
+    color: #666;
+    padding: 8px;
+}
+
+header {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background-image: url('images/hero.jpg');
+    background-position: 0 -260px;
+    background-size: 100%;
+    background-attachment: fixed;
+}
+.search-container {
+    width: 460px;
+    height: 50px;
+    display: flex;
+}
+.search-container input[type='search'] {
+    width: 360px;
+    height: 100%;
+    background-color: #fff;
+    border: none;
+    outline: none;
+}
+input[type='search']::placeholder {
+    font-size: 16px;
+    color: #099;
+    padding: 10px 20px;
+}
+.icon-search {
+    height: 100%;
+    width: 100px;
+    background-color: #099;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon-search i {
+    color: #fff;
+}
+
+section {
+    margin-top: 60px;
+    padding-inline: 80px;
+    background-color: #fff;
+}
+section p {
+    color: #999;
+    line-height: 29px;
+    margin: 0;
+    margin-bottom: 24px;
+}
+section .title-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+section .title-container h1,
+section .title-container h5 {
+    margin: 0;
+}
+section h1 {
+    color: #099;
+    margin-top: 0;
+    font-size: 32px;
+    font-weight: 500;
+}
+.page-number {
+    color: #099;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.page-number h5 {
+    font-weight: 400;
+    font-size: 16px;
+}
+.page-number input {
+    width: 38px;
+    height: 28px;
+    margin: 0 6px;
+    background-color: #f4f4f4;
+    color: #099;
+    border: solid 1px #cccccc;
+    text-align: center;
+}
+
+.photo-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 24px;
+    margin-bottom: 120px;
+}
+.photo-cards .card {
+    width: 400px;
+}
+.photo-cards img {
+    width: 100%;
+    height: 235px;
+}
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.photo-cards .card .details .date {
+    color: #ccc;
+    font-size: 16px;
+    font-weight: 400;
+}
+.photo-cards .card .details .views {
+    color: #999;    
+}
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pagination input {
+    border: none;
+    padding: 19px 50px;
+    border-radius: 4px;
+    font-size: 19px;
+    font-weight: 400;
+    color: white;
+    cursor: pointer;
+    background-color: #099;
+}
+.pagination .previous {
+    background-color: #59bdbd;
+}
+.pages {
+    display: flex;
+    justify-content: center;
+}
+.pagination .pages button {
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 400;
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: rgb(238, 238, 238);
+    color: rgb(153, 153, 153);
+}
+.pagination .pages button:first-of-type, .pagination .pages button:hover {
+    background-color: #099; 
+    color: #fff;
+}
+
+footer {
+    padding-block: 48px 16px;
+    color: #999999;
+    margin-top: 75px;
+    background-color: #eee;
+}
+footer section {
+    margin: 0 370px;
+    padding: 0;
+    background-color: #eee;
+}
+footer .footer_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 40px;
+}
+footer .privacy {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+footer a {
+    text-decoration: none ;
+    color: #999;
+}
+footer h4{
+    margin-top: 0;
+    color: #009999;
+    font-size: 22.4px;
+    font-weight: 500;
+}
+.about {
+    width: 430px;
+}
+.about a {
+    display: inline-block;
+    margin-bottom: 5px;
+    display: inline-block;
+    color: rgb(13, 110, 253);
+}
+.about p {
+    line-height: 27px;
+    font-size: 15.2px;
+}
+.links {
+    line-height: 30px;
+    width: 170px;
+}
+.links a {
+    display: block;
+}
+footer a:hover, nav ul li a:hover {
+    color: #099;
+}
+
+.media {
+    text-align: end;
+}
+.social-media {
+    display: flex;
+    gap: 0 15px;
+    margin-bottom: 50px;
+}
+.social-media a {
+    color: #999;
+    text-decoration: none;
+    width: 44px;
+    height: 44px;
+    display: block;
+    text-align: center;
+    line-height: 44px;
+    background-color: #fff;
+}
+.social-media a i:hover {
+    color: #fff;
+    background-color: #099;
+}

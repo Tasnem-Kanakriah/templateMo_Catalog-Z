@@ -1,0 +1,46 @@
+
+
+@media (min-width: 1500px) and (max-width: 1700px) {
+    footer section {
+        margin: 0 270px;
+    }
+}
+
+@media (min-width: 1300px) and (max-width: 1501px) {
+    footer section {
+        margin: 0 170px;
+    }
+}
+
+@media (min-width: 1100px) and (max-width: 1301px) {
+    footer section {
+        margin: 0 70px;
+    }
+}
+
+@media (max-width: 1101px) {
+    footer section {
+        margin: 0 48px;
+    }
+    footer .footer_container  {
+        flex-wrap: wrap;
+    }
+    .footer_container .about {
+        width: 100vw;
+        margin-bottom: 50px;
+    }
+}
+@media (max-width: 600px) {
+    .links {
+        margin-bottom: 50px;
+    }
+    .media {
+        width: 100%;
+    }
+    .social-media {
+        justify-content: end;
+    }
+    footer .privacy {
+        gap: 20px;
+    }
+}
